@@ -15,7 +15,7 @@ AdvCash is operating with a comprehensive and easy to use Website: www.advcash.c
 
 
 All the personal data remain secure and safe on the AdvCash website that lets the users enable two-step authorization for complete security. 
-Although, AdvCash is a fast and easy to use online money transfer platform, its services are not accessible in Pakistan directly. Users of AdvCash in Pakistan can utilize the services of the trusted e-currency exchanger in order to buy/sell, withdraw and deposit money in AdvCash from Pakistan into their Adv-wallets. 
+Although, AdvCash is a fast and easy to use online money transfer platform, its services are not accessible in Pakistan directly. Users of AdvCash in Pakistan can utilize the services of the trusted e-currency exchanger in order to buy/sell, [withdraw and deposit money in AdvCash from Pakistan](https://www.digitalpaisa.pk/blog/how-to-buy-and-sell-advcash-in-pakistan-via-jazzcash-easypaisa-and-bank-transfer/) into their Adv-wallets. 
 
 
 To buy/sell, withdraw and deposit money in AdvCash from Pakistan is not an available option on the operational website of Advanced Cash, therefore the customers need a third party to withdraw and deposit money in AdvCash from Pakistan.
